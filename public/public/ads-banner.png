@@ -1,0 +1,14 @@
+export default function Home() {
+  return (
+    <main className="flex min-h-screen items-center justify-center bg-gray-100">
+      {/* 广告展示区域 */}
+      <div className="w-full max-w-5xl p-4">
+        <img
+          src="/ads-banner.png"  // 确保图片放在 public 文件夹
+          alt="广告 Slogan"
+          className="w-full rounded-2xl shadow-lg"
+        />
+      </div>
+    </main>
+  );
+}
